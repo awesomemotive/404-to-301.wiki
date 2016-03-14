@@ -9,4 +9,4 @@ Thanks for your interest in **404 to 301**. As I already have one documentation 
 
 **[Plugin Support Forum](https://wordpress.org/support/plugin/404-to-301)**
 
-**[Plugin Direct Support](https://iscode.co/support/)**
+**[Plugin Direct Support](https://iscode.co/contact/)**
