@@ -1,1 +1,1 @@
-This plugin is developed and managed by - **[Joel James](https://iscode.co)**
+This plugin is developed and managed by - **[Joel James](https://thefoxe.com)**
